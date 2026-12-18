@@ -1,9 +1,19 @@
-# hexlet-php-testing
+<div align="center">
 
-[![PHP CI](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/workflow.yml/badge.svg)](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/workflow.yml)
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-php-testing">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
 
----
+# Тестирование на PHP
 
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io/pages/about?utm_source=github&utm_medium=link&utm_campaign=hexlet-php-testing)
+[![CI](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/workflow.yml/badge.svg)](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/workflow.yml)
+[![Check](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/hexlet-php-testing/actions/workflows/check.yml)
 
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io/pages/about?utm_source=github&utm_medium=link&utm_campaign=hexlet-php-testing).
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-php-testing), образовательного проекта.
+
+Установите зависимости командой `make install`. Команда `make test` запускает PHPUnit для тестов из папки _tests/_.
